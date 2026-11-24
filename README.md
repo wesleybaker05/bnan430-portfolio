@@ -42,6 +42,10 @@ AI use: Claude (Anthropic) helped with technical troubleshooting within Express 
 I used Firefly image generation in the training, but the deck has no generated images.
 Training completed: November 16, 2026
 
+
+
+November 23, 2026 - Brand Standard Application in Tableau
+
 Rebranded a public IMDb movie dashboard, then built a brief for Marcus Bell, Director of IMDbPro Sales to determine which production companies should be prioritized for outreach in the next quarter?
 https://public.tableau.com:9443/views/IMDbMovies2000-2022BrandStandard/MoviesExplorer?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 I would install Roboto for all users before opening Tableau, instead of the per user install I used. By making this error, my views were initially cut off.
