@@ -41,3 +41,10 @@ Toughest objection: “If we stop discounting, we lose two-thirds of Tables reve
 AI use: Claude (Anthropic) helped with technical troubleshooting within Express and checked the figures against data I had used previously in other assignmetns, Nov 16, 2026. 
 I used Firefly image generation in the training, but the deck has no generated images.
 Training completed: November 16, 2026
+
+Rebranded a public IMDb movie dashboard, then built a brief for Marcus Bell, Director of IMDbPro Sales to determine which production companies should be prioritized for outreach in the next quarter?
+https://public.tableau.com:9443/views/IMDbMovies2000-2022BrandStandard/MoviesExplorer?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+I would install Roboto for all users before opening Tableau, instead of the per user install I used. By making this error, my views were initially cut off.
+
+AI use: Claude (Anthropic) worked with me for technological difficulties, checked for application of number formatting and layout, and helped ensure that my reasoning was sound in my decision making. November 23, 2026
+
