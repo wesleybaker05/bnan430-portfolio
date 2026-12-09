@@ -12,7 +12,7 @@ I'm a senior studying Business Analytics at the University of Arizona's Eller Co
 
 ## Experience
 
-- **Internal Automations Intern, FinTurk** (present): build internal tooling and n8n automation workflows for an AI-native CRM and migration platform for RIAs.
+- **Internal Automations Intern, FinTurk** (May 2026 to August 2026): built internal tooling and n8n automation workflows for an AI-native CRM and migration platform for RIAs.
 - **Chapter President, Phi Delta Theta, Arizona Alpha** (December 2025 to present): run chapter and executive board meetings and serve as the liaison to the Interfraternity Council, headquarters and alumni.
 - **Analytics Intern, Gainshare Performance Marketing** (May 2025 to August 2025): built internal dashboards to monitor clients across media channels, standardizing data with SQL and Python and visualizing it in Tableau.
 - **Lakefront Coordinator, Winnetka Park District** (April 2024 to July 2025): head supervisor for 150 lifeguards and beach staff across 5 beaches, including scheduling and weekly training.
