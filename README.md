@@ -59,6 +59,7 @@ I'm a senior studying Business Analytics at the University of Arizona's Eller Co
 
 - [IMDb Movies 2000 to 2022: Brand Standard](https://public.tableau.com/app/profile/wes.baker/viz/IMDbMovies2000-2022BrandStandard/MoviesExplorer): rebranded a public dashboard to IMDb's brand standard and built an outreach brief for IMDbPro Sales (Tableau).
 - [Analysis of Service Tiers](https://public.tableau.com/app/profile/wes.baker/viz/AnalysisofServiceTiers/AccountPortfolioDashboard): which Southwest Office Solutions discount policy should change, and what the change is worth (Tableau, Excel).
+- [AI Fluency: Framework & Foundations Certificate](https://public.tableau.com/app/profile/wes.baker/viz/ClaudeAICertificate_17889347074700/Dashboard1): my first published Tableau dashboard, from the Getting Started assignment (Tableau).
 - [Data storytelling work sample](adobe/baker-data-storytelling.pdf): one-page brief to the Southwest CFO on Tables discounting, as my own firm, Baker Street Analytics (Adobe Express).
 - [Pitch deck](adobe/baker-pitch-deck.pdf): seven-slide pitch asking the Southwest CFO to approve a six-week first phase on a Tables discount cap (Adobe Express).
 
