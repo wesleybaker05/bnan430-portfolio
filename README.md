@@ -6,7 +6,7 @@
 
 **Aiming for:** business analyst and data analyst roles
 
-I'm a senior studying Business Analytics at the University of Arizona's Eller College of Management. I turn order, customer and card data into one clear recommendation for a specific decision maker, using Tableau, Excel, Power BI and SQL. The three case studies below each start from a business question and end with a number someone can act on.
+I'm a senior studying Business Analytics at the University of Arizona's Eller College of Management. I turn order, customer and card data into one clear recommendation for a specific decision maker, using Tableau, Excel, Power BI, SQL and Python. I also have experience building automation workflows in n8n. The three case studies below each start from a business question and end with a number someone can act on.
 
 [Tableau Public](https://public.tableau.com/app/profile/wes.baker/vizzes) · [LinkedIn](https://www.linkedin.com/in/wes-baker-26b423183)
 
