@@ -10,7 +10,7 @@ I'm a senior studying Business Analytics at the University of Arizona's Eller Co
 
 [Tableau Public](https://public.tableau.com/app/profile/wes.baker/vizzes) · [LinkedIn](https://www.linkedin.com/in/wes-baker-26b423183)
 
-## Experience
+### Experience
 
 - **Internal Automations Intern, FinTurk** (May 2026 to August 2026): built internal tooling and n8n automation workflows for an AI-native CRM and migration platform for RIAs.
 - **Chapter President, Phi Delta Theta, Arizona Alpha** (December 2025 to present): run chapter and executive board meetings and serve as the liaison to the Interfraternity Council, headquarters and alumni.
